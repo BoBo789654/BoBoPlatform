@@ -1,0 +1,3 @@
+displayName = 快速建BOSS场地：自定义平台长度、层数等
+author = BoBo
+version = 0.2

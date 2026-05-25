@@ -1,0 +1,34 @@
+Configs: {
+	FierceExplosiveConfig: {
+		SlopeTypeSlider: {
+			Tooltip: 设置平台斜坡形态
+			Label: 斜坡类型
+		}
+
+		ClearHeight: {
+			Tooltip: 清除区域向上清除的高度
+			Label: 清除高度
+		}
+
+		PlatformSpacing: {
+			Tooltip: 平台间垂直间隔
+			Label: 平台间隔
+		}
+
+		Width: {
+			Tooltip: 清除区域宽度（左右各一半）
+			Label: 左右宽度
+		}
+
+		DisplayName: Fierce Explosive Config
+	}
+}
+
+Projectiles.FierceExplosiveProjectile.DisplayName: Fierce Explosive Projectile
+
+Items: {
+	FierceExplosive: {
+		Tooltip: ""
+		DisplayName: Fierce Explosive
+	}
+}

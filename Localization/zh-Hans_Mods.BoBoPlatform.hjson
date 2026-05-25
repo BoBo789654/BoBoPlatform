@@ -1,0 +1,40 @@
+Configs: {
+	FierceExplosiveConfig: {
+		SlopeTypeSlider: {
+			Tooltip: 设置平台斜坡形态
+			Label: 斜坡类型
+		}
+
+		ClearHeight: {
+			Tooltip: 清除区域向上清除的高度
+			Label: 清除高度
+		}
+
+		PlatformSpacing: {
+			Tooltip: 平台间垂直间隔
+			Label: 平台间隔
+		}
+
+		Width: {
+			Tooltip: 清除区域宽度（左右各一半）
+			Label: 左右宽度
+		}
+
+		DisplayName: 平台炸药设置
+	}
+}
+
+Projectiles.FierceExplosiveProjectile.DisplayName: 平台炸药
+
+Items: {
+	FierceExplosive: {
+		Tooltip:
+			'''
+			一个炸药，可以挖空区域创建平台，可以到模组配置处调整以下参数：
+			清除高度；左右宽度；平台间隔；平台样式
+			落子无悔嗷
+
+			'''
+		DisplayName: 平台炸药
+	}
+}
