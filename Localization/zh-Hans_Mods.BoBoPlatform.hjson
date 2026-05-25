@@ -21,6 +21,26 @@ Configs: {
 		}
 
 		DisplayName: 平台炸药设置
+
+		ExplodeWall: {
+			Label: 是否炸毁墙体
+			Tooltip: 启用后，爆炸将同时清除墙体
+		}
+
+		PlatformType: {
+			Label: 平台类型
+			Tooltip: 设置生成的平台类型
+		}
+	}
+
+	PlatformTypeEnum: {
+		Tooltip: 平台类型
+		RedPlatform.Tooltip: 红团队平台
+		GreenPlatform.Tooltip: 绿团队平台
+		BluePlatform.Tooltip: 蓝团队平台
+		YellowPlatform.Tooltip: 黄团队平台
+		PinkPlatform.Tooltip: 粉团队平台
+		WhitePlatform.Tooltip: 白团队平台
 	}
 }
 
@@ -31,7 +51,7 @@ Items: {
 		Tooltip:
 			'''
 			一个炸药，可以挖空区域创建平台，可以到模组配置处调整以下参数：
-			清除高度；左右宽度；平台间隔；平台样式
+			清除高度；左右宽度；平台间隔；平台样式；是否清除墙体；平台类型
 			落子无悔嗷
 
 			'''

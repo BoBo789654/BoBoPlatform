@@ -21,6 +21,26 @@ Configs: {
 		}
 
 		DisplayName: Fierce Explosive Config
+
+		ExplodeWall: {
+			Label: 是否炸毁墙体
+			Tooltip: 启用后，爆炸将同时清除墙体
+		}
+
+		PlatformType: {
+			Label: 平台类型
+			Tooltip: 设置生成的平台类型
+		}
+	}
+
+	PlatformTypeEnum: {
+		Tooltip: ""
+		RedPlatform.Tooltip: ""
+		GreenPlatform.Tooltip: ""
+		BluePlatform.Tooltip: ""
+		YellowPlatform.Tooltip: ""
+		PinkPlatform.Tooltip: ""
+		WhitePlatform.Tooltip: ""
 	}
 }
 
